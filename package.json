@@ -1,0 +1,33 @@
+{
+  "name": "xapibridge-sdk",
+  "version": "1.0.0",
+  "description": "SCORM/xAPI/LTI integration hub for training simulators - SCORM 2004 package builder, xAPI statement generator, LMS integration for Moodle, SAP, Cornerstone",
+  "keywords": ["SCORM", "xAPI", "LTI", "LMS", "Moodle", "integration", "training", "simulator", "codexxa"],
+  "homepage": "https://codexxa.in/simulator-development",
+  "bugs": {"url": "https://github.com/Codexxa-Business-Solution/xapibridge-sdk/issues", "email": "contact@codexxa.in"},
+  "license": "MIT",
+  "author": {"name": "Codexxa Business Solutions Pvt Ltd", "email": "contact@codexxa.in", "url": "https://codexxa.in"},
+  "main": "src/xapibridge/__init__.py",
+  "python_requires": ">=3.10",
+  "install_requires": [
+    "numpy>=1.26.0",
+    "pydantic>=2.5.0",
+    "httpx>=0.27.0",
+    "cryptography>=41.0.0"
+  ],
+  "extras_require": {
+    "scorm": ["zipfile36>=0.3.1"],
+    "sapsf": ["msal>=1.26.0"],
+    "moodle": ["xmltodict>=0.13.0"],
+    "cornerstone": ["xmltodict>=0.13.0"],
+    "all": ["zipfile36>=0.3.1", "msal>=1.26.0", "xmltodict>=0.13.0"]
+  },
+  "repository": {"type": "git", "url": "https://github.com/Codexxa-Business-Solution/xapibridge-sdk"},
+  "classifiers": [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Education :: Computer Aided Instruction"
+  ]
+}
